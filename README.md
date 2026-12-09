@@ -108,11 +108,6 @@
 
 ---
 
-<h2 align="center"> GitHub Stats</h2>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=yxomyyxe&background=0a0a0a&ring=ff1e1e&fire=ff1e1e&currStreakLabel=ff1e1e&currStreakNum=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=888888&stroke=e10600&border=e10600" />
 
 <br /><br />
 
