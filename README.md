@@ -1,32 +1,23 @@
 <!-- ============================================================
   README de perfil · yxomyyxe
   Paleta: negro #0a0a0a · rojo #e10600 · rojo claro #ff1e1e
-  Sube "header.gif" y "final.gif" a la raíz del repo junto a este README.md
 ============================================================ -->
 
 <div align="center">
 
 <img src="./header.gif" width="100%" alt="header" />
 
-<h1 align="center">Hi there 👋 soy yxomyyxe</h1>
+<h1 align="center">@yxomyy.ex</h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=FF1E1E&center=true&vCenter=true&width=620&lines=Programador+en+formaci%C3%B3n;Java+%C2%B7+C%2B%2B+%C2%B7+Python+%C2%B7+Dart;Fedora+KDE+%2B+Windows+11" alt="typing animation" />
 
 </div>
 
-<h4 align="center">
-  <b><a href="#-sobre-mí">Sobre mí</a></b>
-  •
-  <b><a href="#️-stack">Stack</a></b>
-  •
-  <b><a href="#️-setup">Setup</a></b>
-  •
-  <a href="#-github-stats">Stats</a>
-</h4>
+
 
 ---
 
-<h2 align="center">🩸 Sobre mí</h2>
+<h2 align="center"> Sobre mí</h2>
 
 <div align="center">
   <table>
@@ -37,10 +28,10 @@
         Uso Linux a diario y Windows cuando toca.
 <pre>
 ~/perfil
-├── ahora/      explorando Flutter y afinando Fedora KDE
-├── mejorando/  lógica, estructuras de datos y POO
-├── idiomas/    español e inglés
-└── extra/      ajustando la terminal o leyendo sobre memoria y observación
+├── ahora/      Explorando Flutter y afinando Fedora KDE
+├── mejorando/  Lógica, estructuras de datos y POO
+├── idiomas/    Español e inglés
+└── extra/      Ajustando la terminal o leyendo sobre memoria y observación
 </pre>
       </td>
     </tr>
@@ -49,7 +40,7 @@
 
 ---
 
-<h2 align="center">⚔️ Stack</h2>
+<h2 align="center"> Stack</h2>
 
 <table align="center" width="100%">
   <tr>
@@ -102,7 +93,7 @@
 
 ---
 
-<h2 align="center">🖥️ Setup</h2>
+<h2 align="center"> Setup</h2>
 
 <div align="center">
 
@@ -117,7 +108,7 @@
 
 ---
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center"> GitHub Stats</h2>
 
 <div align="center">
 
