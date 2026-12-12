@@ -20,9 +20,9 @@
   <table>
     <tr>
       <td align="left">
-        Estoy aprendiendo programación y me gusta entender cómo funcionan las cosas por dentro, no solo hacer que compilen.<br />
-        Ando entre Java, C++ y Python, armando interfaces y maquetación web, y me interesa el desarrollo de apps móviles.<br />
-        Uso Linux a diario y Windows cuando toca.
+        Quiero acabar la carrera para meterme de lleno a la ciberseguridad,
+        ahorita mi prioridad es dominar la consola de Linux y entender cómo responde el sistema desde adentro,
+        en el día a día programo en Java, C++ y Python, maqueto en web y también me interesa construir aplicaciones móviles.
 <pre>
 ~/perfil
 ├── ahora/
