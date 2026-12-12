@@ -1,23 +1,23 @@
 <!-- ============================================================
   README de perfil · yxomyyxe
-  Paleta: negro #0a0a0a · rojo #e10600 · rojo claro #ff1e1e
+  Paleta: escala de grises monocromática (se adapta a modo claro y oscuro)
+  Íconos: carpeta assets/icons (dark/ y light/), fondo transparente
+  Banner: banner_github.gif en la raíz del repo
 ============================================================ -->
 
 <div align="center">
 
-<img src="./header.gif" width="100%" alt="header" />
+<img src="./banner_github.gif" width="100%" alt="banner" />
 
 <h1 align="center">@yxomyy.ex</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=FF1E1E&center=true&vCenter=true&width=620&lines=Programador+en+formaci%C3%B3n;Java+%C2%B7+C%2B%2B+%C2%B7+Python+%C2%B7+Dart;Fedora+KDE+%2B+Windows+11" alt="typing animation" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=C9D1D9&center=true&vCenter=true&width=620&lines=Programador+en+formaci%C3%B3n;Java+%C2%B7+C%2B%2B+%C2%B7+Python+%C2%B7+Dart;Fedora+KDE+%2B+Windows+11"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=24292F&center=true&vCenter=true&width=620&lines=Programador+en+formaci%C3%B3n;Java+%C2%B7+C%2B%2B+%C2%B7+Python+%C2%B7+Dart;Fedora+KDE+%2B+Windows+11" alt="typing animation" /></picture>
 
 </div>
 
-
-
 ---
 
-<h2 align="center"> Sobre mí</h2>
+<h2 align="center">Sobre mí</h2>
 
 <div align="center">
   <table>
@@ -28,10 +28,18 @@
         Uso Linux a diario y Windows cuando toca.
 <pre>
 ~/perfil
-├── ahora/      Explorando Flutter y afinando Fedora KDE
-├── mejorando/  Lógica, estructuras de datos y POO
-├── idiomas/    Español e inglés
-└── extra/      Ajustando la terminal o leyendo sobre memoria y observación
+├── ahora/
+│   Explorando Flutter y
+│   afinando Fedora KDE
+├── mejorando/
+│   Lógica, estructuras
+│   de datos y POO
+├── idiomas/
+│   Español e inglés
+└── extra/
+    Ajustando la terminal o
+    leyendo sobre memoria
+    y observación
 </pre>
       </td>
     </tr>
@@ -40,7 +48,7 @@
 
 ---
 
-<h2 align="center"> Stack</h2>
+<h2 align="center">Stack</h2>
 
 <table align="center" width="100%">
   <tr>
@@ -49,12 +57,12 @@
   </tr>
   <tr>
     <td align="center" valign="middle">
-      <img src="https://img.shields.io/badge/Java-0a0a0a?style=for-the-badge&logo=openjdk&logoColor=ff1e1e" alt="Java" /> <img src="https://img.shields.io/badge/C%2B%2B-0a0a0a?style=for-the-badge&logo=cplusplus&logoColor=ff1e1e" alt="C++" /> <img src="https://img.shields.io/badge/Python-0a0a0a?style=for-the-badge&logo=python&logoColor=ff1e1e" alt="Python" /><br />
-      <img src="https://img.shields.io/badge/HTML5-0a0a0a?style=for-the-badge&logo=html5&logoColor=ff1e1e" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-0a0a0a?style=for-the-badge&logo=css&logoColor=ff1e1e" alt="CSS3" /> <img src="https://img.shields.io/badge/Dart-0a0a0a?style=for-the-badge&logo=dart&logoColor=ff1e1e" alt="Dart" />
+      <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/java.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/java.svg" alt="Java" width="14" height="14" align="absmiddle" /></picture>&nbsp;Java</kbd> &ensp; <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/cpp.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/cpp.svg" alt="C++" width="14" height="14" align="absmiddle" /></picture>&nbsp;C++</kbd> &ensp; <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/python.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/python.svg" alt="Python" width="14" height="14" align="absmiddle" /></picture>&nbsp;Python</kbd><br />
+      <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/html5.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/html5.svg" alt="HTML5" width="14" height="14" align="absmiddle" /></picture>&nbsp;HTML5</kbd> &ensp; <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/css3.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/css3.svg" alt="CSS3" width="14" height="14" align="absmiddle" /></picture>&nbsp;CSS3</kbd> &ensp; <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/dart.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/dart.svg" alt="Dart" width="14" height="14" align="absmiddle" /></picture>&nbsp;Dart</kbd>
     </td>
     <td align="center" valign="middle">
-      <img src="https://img.shields.io/badge/Android_Studio-0a0a0a?style=for-the-badge&logo=androidstudio&logoColor=ff1e1e" alt="Android Studio" /> <img src="https://img.shields.io/badge/IntelliJ_IDEA-0a0a0a?style=for-the-badge&logo=intellijidea&logoColor=ff1e1e" alt="IntelliJ IDEA" /><br />
-      <img src="https://img.shields.io/badge/NetBeans-0a0a0a?style=for-the-badge&logo=apachenetbeanside&logoColor=ff1e1e" alt="NetBeans" /> <img src="https://img.shields.io/badge/VS_Code-0a0a0a?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmMWUxZSI%2BPHBhdGggZD0iTTE3LjYgMi4yIDkuOCA5LjQgNC43IDUuNSAzIDYuNHYxMS4ybDEuNy45IDUuMS0zLjkgNy44IDcuMiAzLjQtMS42VjMuOHpNNC43IDkuNmwyLjYgMi40LTIuNiAyLjR6bTEyLjktMi44djEwLjRMMTEuNSAxMnoiLz48L3N2Zz4%3D&logoColor=ff1e1e" alt="VS Code" />
+      <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/androidstudio.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/androidstudio.svg" alt="Android Studio" width="14" height="14" align="absmiddle" /></picture>&nbsp;Android Studio</kbd> &ensp; <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/intellij.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/intellij.svg" alt="IntelliJ IDEA" width="14" height="14" align="absmiddle" /></picture>&nbsp;IntelliJ IDEA</kbd><br />
+      <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/netbeans.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/netbeans.svg" alt="NetBeans" width="14" height="14" align="absmiddle" /></picture>&nbsp;NetBeans</kbd> &ensp; <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/vscode.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/vscode.svg" alt="VS Code" width="14" height="14" align="absmiddle" /></picture>&nbsp;VS Code</kbd>
     </td>
   </tr>
   <tr>
@@ -63,10 +71,11 @@
   </tr>
   <tr>
     <td align="center" valign="middle">
-      <img src="https://img.shields.io/badge/Flutter-0a0a0a?style=for-the-badge&logo=flutter&logoColor=ff1e1e" alt="Flutter" /> <img src="https://img.shields.io/badge/Java_Swing-0a0a0a?style=for-the-badge&logo=openjdk&logoColor=ff1e1e" alt="Java Swing" />
+      <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/flutter.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/flutter.svg" alt="Flutter" width="14" height="14" align="absmiddle" /></picture>&nbsp;Flutter</kbd> &ensp; <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/java.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/java.svg" alt="Java Swing" width="14" height="14" align="absmiddle" /></picture>&nbsp;Java Swing</kbd>
     </td>
     <td align="center" valign="middle">
-      <img src="https://img.shields.io/badge/Git-0a0a0a?style=for-the-badge&logo=git&logoColor=ff1e1e" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-0a0a0a?style=for-the-badge&logo=github&logoColor=ff1e1e" alt="GitHub" /> <img src="https://img.shields.io/badge/Bash-0a0a0a?style=for-the-badge&logo=gnubash&logoColor=ff1e1e" alt="Bash" /> <img src="https://img.shields.io/badge/Konsole-0a0a0a?style=for-the-badge&logo=kde&logoColor=ff1e1e" alt="Konsole" />
+      <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/git.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/git.svg" alt="Git" width="14" height="14" align="absmiddle" /></picture>&nbsp;Git</kbd> &ensp; <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/github.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/github.svg" alt="GitHub" width="14" height="14" align="absmiddle" /></picture>&nbsp;GitHub</kbd><br />
+      <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/bash.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/bash.svg" alt="Bash" width="14" height="14" align="absmiddle" /></picture>&nbsp;Bash</kbd> &ensp; <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/konsole.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/konsole.svg" alt="Konsole" width="14" height="14" align="absmiddle" /></picture>&nbsp;Konsole</kbd>
     </td>
   </tr>
   <tr>
@@ -75,10 +84,10 @@
   </tr>
   <tr>
     <td align="center" valign="middle">
-      <img src="https://img.shields.io/badge/MySQL-0a0a0a?style=for-the-badge&logo=mysql&logoColor=ff1e1e" alt="MySQL" /> <img src="https://img.shields.io/badge/PostgreSQL-0a0a0a?style=for-the-badge&logo=postgresql&logoColor=ff1e1e" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/SQLite-0a0a0a?style=for-the-badge&logo=sqlite&logoColor=ff1e1e" alt="SQLite" />
+      <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/mysql.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/mysql.svg" alt="MySQL" width="14" height="14" align="absmiddle" /></picture>&nbsp;MySQL</kbd> &ensp; <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/postgresql.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/postgresql.svg" alt="PostgreSQL" width="14" height="14" align="absmiddle" /></picture>&nbsp;PostgreSQL</kbd> &ensp; <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/sqlite.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/sqlite.svg" alt="SQLite" width="14" height="14" align="absmiddle" /></picture>&nbsp;SQLite</kbd>
     </td>
     <td align="center" valign="middle">
-      <img src="https://img.shields.io/badge/Fedora_KDE-0a0a0a?style=for-the-badge&logo=fedora&logoColor=ff1e1e" alt="Fedora KDE" /> <img src="https://img.shields.io/badge/Windows_11-0a0a0a?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmMWUxZSI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjkuMyIgaGVpZ2h0PSI5LjMiLz48cmVjdCB4PSIxMi43IiB5PSIyIiB3aWR0aD0iOS4zIiBoZWlnaHQ9IjkuMyIvPjxyZWN0IHg9IjIiIHk9IjEyLjciIHdpZHRoPSI5LjMiIGhlaWdodD0iOS4zIi8%2BPHJlY3QgeD0iMTIuNyIgeT0iMTIuNyIgd2lkdGg9IjkuMyIgaGVpZ2h0PSI5LjMiLz48L3N2Zz4%3D&logoColor=ff1e1e" alt="Windows 11" />
+      <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/fedora.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/fedora.svg" alt="Fedora KDE" width="14" height="14" align="absmiddle" /></picture>&nbsp;Fedora KDE</kbd> &ensp; <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/windows11.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/windows11.svg" alt="Windows 11" width="14" height="14" align="absmiddle" /></picture>&nbsp;Windows 11</kbd>
     </td>
   </tr>
   <tr>
@@ -86,31 +95,28 @@
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img src="https://img.shields.io/badge/Idioma-Espa%C3%B1ol-0a0a0a?style=for-the-badge&labelColor=e10600" alt="Español" /> <img src="https://img.shields.io/badge/Idioma-English-0a0a0a?style=for-the-badge&labelColor=e10600" alt="English" />
+      Español &nbsp;·&nbsp; English
     </td>
   </tr>
 </table>
 
 ---
 
-<h2 align="center"> Setup</h2>
+<h2 align="center">Setup</h2>
 
 <div align="center">
 
-| Rol | Entorno | Detalles |
-| :--- | :--- | :--- |
-| **Daily Driver** | <img src="https://img.shields.io/badge/-0a0a0a?style=flat-square&logo=fedora&logoColor=ff1e1e" align="absmiddle" /> **Fedora KDE Plasma** | Entorno principal de desarrollo |
-| **Cuando toca** | <img src="https://img.shields.io/badge/-0a0a0a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmMWUxZSI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjkuMyIgaGVpZ2h0PSI5LjMiLz48cmVjdCB4PSIxMi43IiB5PSIyIiB3aWR0aD0iOS4zIiBoZWlnaHQ9IjkuMyIvPjxyZWN0IHg9IjIiIHk9IjEyLjciIHdpZHRoPSI5LjMiIGhlaWdodD0iOS4zIi8%2BPHJlY3QgeD0iMTIuNyIgeT0iMTIuNyIgd2lkdGg9IjkuMyIgaGVpZ2h0PSI5LjMiLz48L3N2Zz4%3D" align="absmiddle" /> **Windows 11** | Dual-boot / pruebas específicas |
-| **Terminal & Shell** | <img src="https://img.shields.io/badge/-0a0a0a?style=flat-square&logo=kde&logoColor=ff1e1e" align="absmiddle" /> **Konsole** + <img src="https://img.shields.io/badge/-0a0a0a?style=flat-square&logo=gnubash&logoColor=ff1e1e" align="absmiddle" /> **Bash** | Flujo CLI con `gh` y `git` |
-| **Notas & Navegador** | <img src="https://img.shields.io/badge/-0a0a0a?style=flat-square&logo=obsidian&logoColor=ff1e1e" align="absmiddle" /> **Obsidian** • <img src="https://img.shields.io/badge/-0a0a0a?style=flat-square&logo=brave&logoColor=ff1e1e" align="absmiddle" /> **Brave** | Documentación y pruebas web |
+| Rol | Entorno |
+| :--- | :--- |
+| **Daily Driver** | <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/fedora.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/fedora.svg" alt="Fedora KDE Plasma" width="14" height="14" align="absmiddle" /></picture>&nbsp;Fedora KDE Plasma</kbd><br /><small>Entorno principal de desarrollo</small> |
+| **Cuando toca** | <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/windows11.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/windows11.svg" alt="Windows 11" width="14" height="14" align="absmiddle" /></picture>&nbsp;Windows 11</kbd><br /><small>Dual-boot / pruebas específicas</small> |
+| **Terminal & Shell** | <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/konsole.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/konsole.svg" alt="Konsole" width="14" height="14" align="absmiddle" /></picture>&nbsp;Konsole</kbd> + <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/bash.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/bash.svg" alt="Bash" width="14" height="14" align="absmiddle" /></picture>&nbsp;Bash</kbd><br /><small>Flujo CLI con `gh` y `git`</small> |
+| **Notas & Navegador** | <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/obsidian.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/obsidian.svg" alt="Obsidian" width="14" height="14" align="absmiddle" /></picture>&nbsp;Obsidian</kbd> • <kbd><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/dark/brave.svg"><img src="https://raw.githubusercontent.com/yxomyyxe/yxomyyxe/main/assets/icons/light/brave.svg" alt="Brave" width="14" height="14" align="absmiddle" /></picture>&nbsp;Brave</kbd><br /><small>Documentación y pruebas web</small> |
 
 </div>
 
 ---
 
+<br />
 
-<br /><br />
-
-<img src="./final.gif" width="100%" alt="final" />
-
-</div>
+<img src="./banner_github.gif" width="100%" alt="banner" />
