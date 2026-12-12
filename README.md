@@ -1,8 +1,5 @@
 <!-- ============================================================
   README de perfil · yxomyyxe
-  Paleta: escala de grises monocromática (se adapta a modo claro y oscuro)
-  Íconos: carpeta assets/icons (dark/ y light/), fondo transparente
-  Banner: banner_github.gif en la raíz del repo
 ============================================================ -->
 
 <div align="center">
