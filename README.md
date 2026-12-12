@@ -26,8 +26,7 @@
 <pre>
 ~/perfil
 ├── ahora/
-│   Explorando Flutter y
-│   afinando Fedora KDE
+│   Afinando Fedora KDE
 ├── mejorando/
 │   Lógica, estructuras
 │   de datos y POO
