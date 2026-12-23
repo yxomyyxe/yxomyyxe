@@ -16,13 +16,11 @@
 
 <h2 align="center">Sobre mí</h2>
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="left">
-       Estudiante con el objetivo de especializarme en ciberseguridad al terminar la carrera.
-        Actualmente me enfoco en dominar la terminal de Linux y comprender el funcionamiento interno del sistema.
-        Programo de forma habitual en Java, C++ y Python, desarrollo maquetación web y tengo interés en la creación de aplicaciones móviles.
+<p>Estudiante con el objetivo de especializarme en <b>ciberseguridad</b> al terminar la carrera.</p>
+
+<p>Actualmente me enfoco en dominar la terminal de Linux y comprender el funcionamiento interno del sistema.</p>
+
+<p>Programo de forma habitual en Java, C++ y Python, desarrollo maquetación web y tengo interés en la creación de aplicaciones móviles.</p>
 <pre>
 ~/perfil
 ├── ahora/
