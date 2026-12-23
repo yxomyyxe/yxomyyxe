@@ -8,7 +8,7 @@
 
 <h1 align="center">@yxomyy.ex</h1>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=C9D1D9&center=true&vCenter=true&width=620&lines=Programador+en+formaci%C3%B3n;Java+%C2%B7+C%2B%2B+%C2%B7+Python+%C2%B7+Dart;CachyOS+%2B+Niri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=24292F&center=true&vCenter=true&width=620&lines=Programador+en+formaci%C3%B3n;Java+%C2%B7+C%2B%2B+%C2%B7+Python+%C2%B7+Dart;CachyOS+%2B+Niri" alt="typing animation" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=C9D1D9&center=true&vCenter=true&width=620&lines=Java+%C2%B7+C%2B%2B+%C2%B7+Python+%C2%B7+Dart;CachyOS+%2B+Niri"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=1000&color=24292F&center=true&vCenter=true&width=620&lines=Java+%C2%B7+C%2B%2B+%C2%B7+Python+%C2%B7+Dart;CachyOS+%2B+Niri" alt="typing animation" /></picture>
 
 </div>
 
