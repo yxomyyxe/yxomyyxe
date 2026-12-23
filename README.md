@@ -20,9 +20,9 @@
   <table>
     <tr>
       <td align="left">
-        Quiero acabar la carrera para meterme de lleno a la ciberseguridad,
-        ahorita mi prioridad es dominar la consola de Linux y entender cómo responde el sistema desde adentro,
-        en el día a día programo en Java, C++ y Python, maqueto en web y también me interesa construir aplicaciones móviles.
+       Estudiante con el objetivo de especializarme en ciberseguridad al terminar la carrera.
+        Actualmente me enfoco en dominar la terminal de Linux y comprender el funcionamiento interno del sistema.
+        Programo de forma habitual en Java, C++ y Python, desarrollo maquetación web y tengo interés en la creación de aplicaciones móviles.
 <pre>
 ~/perfil
 ├── ahora/
